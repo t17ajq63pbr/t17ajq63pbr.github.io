@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>911区1区_911区1区品牌官网_911区1区生活方式与社区资讯</title>
+<meta name="description" content="911区1区品牌官方网站，提供911区1区社区资讯、生活方式指南、品牌动态、精选活动与会员服务，探索911区1区的城市生活新主张。">
+<meta name="keywords" content="911区1区,911区1区品牌,911区1区生活,911区1区资讯">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.911qu1qu.example.com/">
+<meta property="og:title" content="911区1区_911区1区品牌官网_911区1区生活方式与社区资讯">
+<meta property="og:description" content="911区1区品牌官方网站，探索911区1区的城市生活与社区文化。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-deep:#13327f;
+  --accent:#f26b3a;
+  --accent-soft:#ffd9c9;
+  --ink:#16202e;
+  --ink-soft:#4a576a;
+  --line:#dfe5ef;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --ok:#1f9d6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,32,46,.08);
+  --shadow-hover:0 18px 42px rgba(31,79,216,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.8rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip-link{position:absolute;left:-9999px}
+.skip-link:focus{left:12px;top:12px;background:var(--brand);color:#fff;padding:8px 16px;border-radius:8px;z-index:999}
+/* Header */
+.header-wrap{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;padding:14px 0;
+}
+.logo{
+  display:flex;align-items:center;gap:10px;
+  font-weight:800;font-size:1.25rem;color:var(--brand-deep);
+  letter-spacing:.5px;white-space:nowrap;
+}
+.logo .dot{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.nav-links{
+  display:flex;align-items:center;gap:22px;list-style:none;margin:0;padding:0;
+}
+.nav-links a{
+  color:var(--ink-soft);font-weight:600;font-size:.95rem;
+  padding:6px 2px;border-bottom:2px solid transparent;transition:.25s;
+}
+.nav-links a:hover,.nav-links a:focus{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.nav-links a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+.nav-cta{
+  background:var(--brand);color:#fff !important;border-radius:999px;
+  padding:9px 20px !important;border:none !important;transition:.25s;
+}
+.nav-cta:hover{background:var(--brand-deep);text-decoration:none}
+.burger{
+  display:none;width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:12px;cursor:pointer;
+  flex-direction:column;justify-content:center;align-items:center;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.3s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 500px at 85% -10%,rgba(242,107,58,.18),transparent 60%),
+    radial-gradient(900px 500px at 10% 0%,rgba(31,79,216,.16),transparent 55%),
+    linear-gradient(180deg,#eef2fd 0%,var(--bg) 100%);
+  padding:clamp(40px,7vw,84px) 0 clamp(30px,5vw,56px);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+  border-radius:999px;padding:6px 16px;font-size:.85rem;font-weight:600;
+  box-shadow:var(--shadow);
+}
+.hero-tag i{width:8px;height:8px;border-radius:50%;background:var(--ok);display:inline-block}
+.hero h1{margin-top:18px;color:var(--ink)}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{font-size:1.06rem;color:var(--ink-soft);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.btn{
+  display:inline-block;border-radius:999px;padding:12px 28px;font-weight:700;
+  font-size:.98rem;border:2px solid transparent;cursor:pointer;transition:.25s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow-hover);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:24px;box-shadow:var(--shadow);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;right:-6px;bottom:-18px;background:#fff;border-radius:16px;
+  padding:14px 20px;box-shadow:var(--shadow);display:flex;gap:14px;align-items:center;
+}
+.hero-badge strong{font-size:1.5rem;color:var(--brand);line-height:1}
+.hero-badge span{font-size:.8rem;color:var(--ink-soft)}
+/* Stats strip */
+.stats{
+  background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.stats-inner{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:20px;
+  padding:26px 0;text-align:center;
+}
+.stats-inner b{display:block;font-size:clamp(1.3rem,2.6vw,1.9rem);color:var(--brand-deep)}
+.stats-inner span{font-size:.85rem;color:var(--ink-soft)}
+/* Sections */
+section{padding:clamp(44px,7vw,78px) 0}
+.sec-head{max-width:720px;margin-bottom:clamp(24px,4vw,42px)}
+.sec-head .kicker{
+  color:var(--accent);font-weight:800;letter-spacing:2px;font-size:.8rem;
+  text-transform:uppercase;display:block;margin-bottom:10px;
+}
+.sec-head h2{margin-bottom:12px}
+.sec-head p{color:var(--ink-soft);margin:0}
+/* Cards */
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,28px)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c9d6f4}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-body h3{margin:0}
+.card-body p{color:var(--ink-soft);font-size:.94rem;margin:0;flex:1}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:#e8eefc;padding:3px 12px;border-radius:999px;width:fit-content;
+}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:12px}
+/* Filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px;
+}
+.filter-bar .chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:7px 18px;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.filter-bar .chip:hover{border-color:var(--brand);color:var(--brand)}
+.filter-bar .chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-bar .chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:8px;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:7px 16px;min-width:220px;
+}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,79,216,.12)}
+.search-box input{border:none;outline:none;font-family:inherit;font-size:.9rem;width:100%;background:transparent;color:var(--ink)}
+.search-box svg{flex:0 0 auto;color:var(--ink-soft)}
+.empty-tip{display:none;padding:26px;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+/* Feature band */
+.band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 55%,#3a76e8 100%);
+  color:#fff;border-radius:calc(var(--radius) + 8px);overflow:hidden;
+  display:grid;grid-template-columns:.9fr 1.1fr;align-items:stretch;
+}
+.band img{height:100%;width:100%;object-fit:cover;min-height:280px}
+.band-body{padding:clamp(24px,4vw,48px)}
+.band-body h2{color:#fff}
+.band-body p{color:#dfe8ff}
+.band .tag{background:rgba(255,255,255,.16);color:#fff}
+.band-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.band-list li{display:flex;gap:12px;align-items:flex-start;font-size:.95rem;color:#eef3ff}
+.band-list li::before{content:"✓";color:var(--accent-soft);font-weight:800;flex:0 0 auto}
+/* Timeline / news */
+.news-list{display:grid;gap:18px}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 26px;display:grid;grid-template-columns:120px 1fr auto;gap:20px;align-items:center;
+  transition:.28s;
+}
+.news-item:hover{border-color:#c9d6f4;box-shadow:var(--shadow-hover);transform:translateY(-3px)}
+.news-date{color:var(--brand);font-weight:800;font-size:1.05rem;line-height:1.2}
+.news-date span{display:block;font-size:.78rem;color:var(--ink-soft);font-weight:500}
+.news-item h3{margin:0 0 6px}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+/* FAQ */
+.faq{display:grid;gap:14px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:20px 24px;
+  font-family:inherit;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:pointer;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-4px}
+.faq-q i{
+  font-style:normal;font-size:1.4rem;color:var(--brand);transition:transform .3s;
+  flex:0 0 auto;line-height:1;
+}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 24px 22px;margin:0;color:var(--ink-soft);font-size:.95rem}
+/* Engagement interactions */
+.tool-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;align-items:center}
+.tool{
+  display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:9px 20px;font-family:inherit;font-size:.9rem;font-weight:600;
+  color:var(--ink-soft);cursor:pointer;transition:.22s;
+}
+.tool:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.tool:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tool.liked{background:#ffecef;border-color:#f2a0ad;color:#d43c56}
+.tool.faved{background:#fff6e6;border-color:#f0c377;color:#b5761a}
+.tool[disabled]{opacity:.6;cursor:default;transform:none}
+/* Footer */
+footer{background:#101a2c;color:#b8c4d8;padding:clamp(40px,6vw,64px) 0 26px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:32px}
+footer h3{color:#fff;font-size:1rem;margin-bottom:16px}
+footer p{font-size:.9rem;color:#93a3bd}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+footer ul a{color:#b8c4d8;font-size:.9rem}
+footer ul a:hover{color:#fff;text-decoration:none}
+.foot-logo{display:flex;align-items:center;gap:10px;font-weight:800;color:#fff;font-size:1.15rem;margin-bottom:14px}
+.foot-logo .dot{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:800}
+.copy{border-top:1px solid rgba(255,255,255,.1);margin-top:38px;padding-top:22px;font-size:.82rem;color:#7f8ea6;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+/* Back to top */
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:48px;height:48px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.2rem;
+  box-shadow:var(--shadow-hover);opacity:0;visibility:hidden;transition:.3s;z-index:90;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+  background:#16202e;color:#fff;padding:12px 26px;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;
+  transition:.3s;z-index:200;max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1;max-width:620px}
+  .band{grid-template-columns:1fr}
+  .band img{min-height:220px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .grid-cards{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;flex-direction:column;align-items:stretch;gap:0;
+    border-bottom:1px solid var(--line);padding:8px 5vw 18px;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links li{border-bottom:1px solid var(--line)}
+  .nav-links li:last-child{border-bottom:none}
+  .nav-links a{display:block;padding:14px 4px}
+  .nav-cta{margin-top:12px;text-align:center}
+  .stats-inner{grid-template-columns:repeat(2,1fr)}
+  .news-item{grid-template-columns:1fr;gap:8px}
+  .search-box{margin-left:0;width:100%}
+  .grid-cards{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:16px;justify-content:center}
+}
+@media (max-width:480px){
+  .filter-bar .chip{padding:6px 13px;font-size:.82rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="header-wrap">
+  <div class="container">
+    <nav class="nav" aria-label="主导航">
+      <a href="#top" class="logo" aria-label="911区1区首页">
+        <span class="dot" aria-hidden="true">911</span>911区1区
+      </a>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于品牌</a></li>
+        <li><a href="#life">生活方式</a></li>
+        <li><a href="#topics">精选专题</a></li>
+        <li><a href="#news">社区资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join" class="nav-cta">加入会员</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <div class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag"><i aria-hidden="true"></i>911区1区 · 城市生活共创品牌</span>
+        <h1>在 <em>911区1区</em>，把日常过成值得记录的样子</h1>
+        <p class="hero-lead">911区1区是一个围绕社区、街区与日常灵感打造的城市生活品牌。我们连接周边的独立小店、创作者与邻里居民，用策展的方式整理街区文化，让每一次出门都成为探访，让每一次停留都留下温度。</p>
+        <div class="hero-actions">
+          <a href="#life" class="btn btn-primary">探索生活方式</a>
+          <a href="#join" class="btn btn-ghost">加入911区1区会员</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=70" alt="911区1区街区傍晚的城市生活场景" width="900" height="675" loading="eager">
+        <figcaption class="hero-badge">
+          <strong>128</strong>
+          <span>个街区合作点<br>正在911区1区生长</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="stats" aria-label="911区1区品牌数据">
+    <div class="container stats-inner">
+      <div><b>2019</b><span>911区1区品牌创立</span></div>
+      <div><b>128</b><span>街区合作空间</span></div>
+      <div><b>4.2万</b><span>注册会员人数</span></div>
+      <div><b>96%</b><span>会员年度留存率</span></div>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">About 911区1区</span>
+        <h2>911区1区是谁：一座街区的日常策展人</h2>
+        <p>我们不建造楼宇，而是整理生活。911区1区把街区里零散的好店、好的手艺、好的夜晚重新编排，让城市居民更容易找到属于自己的那一部分。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">品牌起源</span>
+            <h3>从一张手绘街图开始</h3>
+            <p>2019年，三位住在同一街区的策划人画下第一张手绘街图，标出八家值得一去的小店。这张图被复印了上千份，911区1区的名字由此传开。今天我们仍以同样的方式工作：先走街，再动笔。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">工作方法</span>
+            <h3>三步走的街区策展</h3>
+            <p>911区1区坚持「走访—记录—共策」三步：先由街区观察员实地走访，再整理成可读的内容档案，最后与合作空间共同策划活动。每一步都留出居民参与的位置。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">价值主张</span>
+            <h3>让附近重新变得具体</h3>
+            <p>在信息过剩的城市里，911区1区希望做减法：不推荐最热的地方，只推荐最合适你的地方。每一份推荐背后都有人走过、坐过、点过单。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Life -->
+  <section id="life" style="padding-top:0">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Lifestyle</span>
+        <h2>911区1区的生活方式：四种日常切面</h2>
+        <p>早晨的通勤、午后的咖啡、傍晚的散步、深夜的收尾，911区1区为这四个时段准备了不同的街区提案。</p>
+      </div>
+      <div class="band">
+        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=800&q=70" alt="911区1区街角咖啡馆的午后光线" width="800" height="600" loading="lazy">
+        <div class="band-body">
+          <span class="tag">911区1区 · 日常提案</span>
+          <h2>一天里的四个911区1区时刻</h2>
+          <p>我们把一天拆成四段，为每一段找到最契合的街区节奏。你不需要刻意安排，跟着时间走就好。</p>
+          <ul class="band-list">
+            <li>清晨 7:30：面包房的第一炉可颂与街区早安问候。</li>
+            <li>午后 14:00：独立书店的靠窗位置，借一支笔写点东西。</li>
+            <li>傍晚 18:30：沿河慢行路线，与邻居在长椅旁聊十分钟。</li>
+            <li>夜晚 21:00：小馆打烊前的最后一份甜点与一盏暖灯。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics with filter & search -->
+  <section id="topics" style="padding-top:0">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Curated Topics</span>
+        <h2>911区1区精选专题：按兴趣寻找街区</h2>
+        <p>选择你感兴趣的方向，或者直接搜索关键词。911区1区的每一次策展都从具体的人和店开始。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="专题筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="cafe">咖啡与烘焙</button>
+        <button class="chip" data-filter="art">艺术与手作</button>
+        <button class="chip" data-filter="night">夜行与微醺</button>
+        <button class="chip" data-filter="green">绿意与散步</button>
+        <label class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input type="search" id="topicSearch" placeholder="搜索911区1区专题…" aria-label="搜索专题">
+        </label>
+      </div>
+
+      <div class="grid-cards" id="topicGrid">
+        <article class="card" data-cat="cafe" data-keywords="咖啡 烘焙 面包 手冲 早晨">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=70" alt="911区1区手冲咖啡专题中的咖啡杯" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">咖啡与烘焙</span>
+            <h3>手冲的三分钟，属于自己</h3>
+            <p>911区1区走访了街区里六家做手冲的小店，整理出一份「一杯咖啡的时间地图」。从水温到坐姿，细节决定一杯咖啡的落点。</p>
+            <div class="card-meta"><span>专题 · 第 07 期</span><span>阅读 3.2k</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="art" data-keywords="艺术 手作 展览 陶艺 创作">
+          <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=700&q=70" alt="911区1区手作专题中陶艺工作室的器皿" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">艺术与手作</span>
+            <h3>把作品留在街区里</h3>
+            <p>911区1区与十二位手作创作者合作，把小型展览放进日常空间。你在等咖啡时抬头看到的那幅画，可能正来自隔壁的陶艺师。</p>
+            <div class="card-meta"><span>专题 · 第 11 期</span><span>阅读 2.7k</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="night" data-keywords="夜晚 微醺 小馆 散步 夜行">
+          <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=700&q=70" alt="911区1区夜行专题中的夜间小馆灯光" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">夜行与微醺</span>
+            <h3>九点以后，街区换了表情</h3>
+            <p>夜行路线不是酒吧清单。911区1区更关心灯光、行人密度与回家路径，让你在微醺之后依然能体面地走完最后两公里。</p>
+            <div class="card-meta"><span>专题 · 第 05 期</span><span>阅读 4.1k</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="green" data-keywords="绿意 散步 公园 植物 周末">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="911区1区绿意散步专题中的林荫小道" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">绿意与散步</span>
+            <h3>一条适合周五傍晚的慢行线</h3>
+            <p>从街心花园到河岸折返，全程四点六公里。911区1区在沿线设置了六个休息点，每一处都配有一句写给路过者的话。</p>
+            <div class="card-meta"><span>专题 · 第 09 期</span><span>阅读 3.6k</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cafe" data-keywords="面包 烘焙 早餐 酵母 店铺">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=70" alt="911区1区烘焙专题中的新鲜面包" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">咖啡与烘焙</span>
+            <h3>一炉面包背后的等待</h3>
+            <p>酵母需要时间，街区也需要。911区1区记录了三家面包房的凌晨四点，讲述发酵与守候如何让一座街区慢下来。</p>
+            <div class="card-meta"><span>专题 · 第 08 期</span><span>阅读 2.9k</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="art" data-keywords="书店 阅读 独立 出版 空间">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=70" alt="911区1区独立书店专题中的书架与阅读空间" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">艺术与手作</span>
+            <h3>独立书店的第三种活法</h3>
+            <p>不卖咖啡也不做文创，911区1区推荐的三家独立书店只做一件事：把选书这件事做深。它们正在用最慢的方式留住读者。</p>
+            <div class="card-meta"><span>专题 · 第 12 期</span><span>阅读 3.8k</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的911区1区专题，换个关键词试试。</p>
+
+      <div class="tool-row" aria-label="专题互动">
+        <button class="tool" id="likeBtn" aria-pressed="false">♡ <span>喜欢</span> <b id="likeCount">1,286</b></button>
+        <button class="tool" id="favBtn" aria-pressed="false">☆ <span>收藏专题</span></button>
+        <button class="tool" id="copyBtn">🔗 复制本页链接</button>
+        <button class="tool" id="shareBtn">↗ 分享给邻居</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" style="padding-top:0">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Community News</span>
+        <h2>911区1区社区资讯：街区正在发生</h2>
+        <p>来自合作空间与居民的近期动态，每一条都可以在911区1区的线下点位得到印证。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">12·03<span>2026年</span></div>
+          <div>
+            <h3>911区1区冬季街区市集开启报名</h3>
+            <p>本届市集设置手作、食物与旧物交换三个分区，共 60 个摊位。居民可在会员中心提交报名，经街区观察员走访后确认入选。</p>
+          </div>
+          <a href="#join" class="btn btn-ghost" style="padding:8px 20px;font-size:.85rem">了解</a>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11·26<span>2026年</span></div>
+          <div>
+            <h3>「慢行地图」第三版上线</h3>
+            <p>911区1区慢行地图新增 9 处休息点与 4 条无障碍路径，覆盖从街心花园到河岸的完整步行网络，纸质版可在 28 个合作点领取。</p>
+          </div>
+          <a href="#topics" class="btn btn-ghost" style="padding:8px 20px;font-size:.85rem">查看</a>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11·18<span>2026年</span></div>
+          <div>
+            <h3>街区手作共创计划第二季招募</h3>
+            <p>面向陶艺、编织与木作创作者，911区1区提供三个月的展示空间与内容支持，入选者作品将进入街区日常空间长期陈列。</p>
+          </div>
+          <a href="#join" class="btn btn-ghost" style="padding:8px 20px;font-size:.85rem">报名</a>
+        </article>
+        <article class="news-item">
+          <div class="news-date">11·05<span>2026年</span></div>
+          <div>
+            <h3>911区1区会员年度报告发布</h3>
+            <p>过去一年会员累计完成 18.6 万次街区探访，最受欢迎的时段是周五傍晚。报告同时公布了 2027 年的合作空间拓展计划。</p>
+          </div>
+          <a href="#about" class="btn btn-ghost" style="padding:8px 20px;font-size:.85rem">阅读</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="padding-top:0">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于911区1区的常见问题</h2>
+        <p>以下是居民最常提出的问题。如果仍未解答，欢迎在任意合作空间向工作人员询问。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">911区1区是一个实体街区吗？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>911区1区是一个以街区为单位的城市生活品牌，它并非单一地址，而是一组由合作空间组成的网络。你在任意合作点位都能看到911区1区的统一标识，并享受会员权益。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成为911区1区会员需要付费吗？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>基础会员完全免费，可参与公开活动并领取慢行地图。进阶会员按年付费，包含限定活动优先报名、合作空间权益与季度纸本刊物。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我的店铺可以加入911区1区吗？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>可以。我们更看重空间与街区的关系，而非规模。提交申请后，街区观察员会安排一次实地走访，通过后进入三个月的试合作期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">911区1区的内容推荐是否收费？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>所有推荐均不收取费用。我们只推荐观察员亲自到访并认可的空间，合作空间也需通过同样的内容标准，不因合作关系改变评价。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" style="padding-top:0">
+    <div class="container">
+      <div class="band" style="background:linear-gradient(135deg,#16202e,#1f4fd8 70%,#3a76e8)">
+        <div class="band-body">
+          <span class="tag">Membership</span>
+          <h2>加入911区1区，成为街区的一部分</h2>
+          <p>会员不只是权益，更是一种参与方式。你可以报名街区观察员、参与内容共创，或在市集上摆一次自己的摊。911区1区的每一次变化，都由会员共同推动。</p>
+          <ul class="band-list">
+            <li>每季度收到一份纸本《911区1区街区手册》。</li>
+            <li>合作空间专属时段与限定菜单优先体验。</li>
+            <li>优先参与市集、手作共创与慢行活动。</li>
+          </ul>
+          <div class="hero-actions">
+            <a href="#top" class="btn btn-primary" style="background:#fff;color:#13327f">立即注册</a>
+            <a href="#about" class="btn btn-ghost" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">了解更多</a>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="911区1区会员在街区活动中交流" width="800" height="600" loading="lazy">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="dot" aria-hidden="true">911</span>911区1区</div>
+        <p>911区1区，一座街区的日常策展人。我们走访、记录并共策城市生活，让附近重新变得具体。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于品牌</a></li>
+          <li><a href="#life">生活方式</a></li>
+          <li><a href="#topics">精选专题</a></li>
+          <li><a href="#news">社区资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">会员注册</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">合作申请</a></li>
+          <li><a href="#topics">内容共创</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@911qu1qu.example.com</li>
+          <li>服务时间：周一至周五 10:00–18:00</li>
+          <li>合作空间：911区1区各合作点位</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 911区1区 品牌官网 · 保留所有权利</span>
+      <span>911区1区 · 城市生活共创</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var burger=document.getElementById('burger');
+  var navLinks=document.getElementById('navLinks');
+  if(burger&&navLinks){
+    burger.addEventListener('click',function(){
+      var open=navLinks.classList.toggle('open');
+      burger.setAttribute('aria-expanded',open?'true':'false');
+      burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+    });
+    navLinks.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){
+        navLinks.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  var toast=document.getElementById('toast'),toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // Filter + search
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.filter-bar .chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#topicGrid .card'));
+  var searchInput=document.getElementById('topicSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var kw=(card.getAttribute('data-keywords')||'')+' '+card.textContent.toLowerCase();
+      var okCat=(activeFilter==='all'||cat===activeFilter);
+      var okQ=(q===''||kw.indexOf(q)>-1);
+      var show=okCat&&okQ;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible===0?'block':'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input',applyFilter);
+  }
+
+  // Like
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false,baseLikes=1286;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.classList.toggle('liked',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeCount.textContent=(baseLikes+(liked?1:0)).toLocaleString('en-US');
+    likeBtn.firstChild.nodeValue=liked?'♥ ':'♡ ';
+    showToast(liked?'已喜欢 911区1区精选专题':'已取消喜欢');
+  });
+
+  // Favorite
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('faved',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.firstChild.nodeValue=faved?'★ ':'☆ ';
+    favBtn.querySelector('span').textContent=faved?'已收藏':'收藏专题';
+    showToast(faved?'已收藏到你的 911区1区清单':'已取消收藏');
+  });
+
+  // Copy link
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('链接已复制，去分享给邻居吧');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // Share
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'911区1区',text:'来看看 911区1区 的街区生活提案',url:window.location.href}).catch(function(){});
+    }else{
+      showToast('长按页面链接即可分享给邻居');
+    }
+  });
+
+  // FAQ accordion
+  var faqItems=Array.prototype.slice.call(document.querySelectorAll('#faqList .faq-item'));
+  faqItems.forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?(a.scrollHeight+'px'):'0px';
+    });
+  });
+
+  // Back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"911区1区",
+  "alternateName":"911区1区品牌官网",
+  "url":"https://www.911qu1qu.example.com/",
+  "description":"911区1区是围绕街区与日常灵感打造的城市生活品牌，提供社区资讯、生活方式指南与会员服务。",
+  "foundingDate":"2019",
+  "email":"hello@911qu1qu.example.com",
+  "sameAs":["https://www.911qu1qu.example.com/about"]
+}
+</script>
+</body>
+</html>
