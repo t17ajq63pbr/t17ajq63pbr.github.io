@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红豆影院电视剧免费观看在线高清_红豆影院在线电视剧高清免费_红豆影院电视剧观看指南</title>
+<meta name="description" content="红豆影院专注电视剧免费观看在线高清体验，提供热播剧集分类导航、高清播放说明与观影指南，帮助剧迷快速找到想看的电视剧资源与追剧节奏。">
+<meta name="keywords" content="红豆影院,电视剧免费观看,在线高清,追剧,电视剧">
+<meta name="renderer" content="webkit">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c0392b;
+  --brand-deep:#8e2620;
+  --brand-soft:#f7e4e1;
+  --accent:#f0a03c;
+  --ink:#25272e;
+  --ink-2:#4c505c;
+  --ink-3:#7b808f;
+  --line:#e6e3e0;
+  --bg:#fbf9f7;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(60,30,25,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--ink);
+  line-height:1.75;-webkit-font-smoothing:antialiased;
+  font-size:clamp(15px,.95vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4em;
+  padding:.62em 1.35em;border-radius:999px;border:1px solid transparent;
+  font-size:.94rem;font-weight:600;cursor:pointer;
+  transition:transform .18s ease,background .18s ease,color .18s ease,box-shadow .18s ease;
+  background:var(--brand);color:#fff;
+}
+.btn:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 8px 18px rgba(192,57,43,.25)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn.ghost{background:transparent;color:var(--brand);border-color:var(--brand)}
+.btn.ghost:hover{background:var(--brand-soft);color:var(--brand-deep)}
+/* 顶部 */
+.topbar{background:linear-gradient(90deg,var(--brand-deep),var(--brand) 55%,#d9622f);color:#fff;font-size:.8rem;letter-spacing:.04em}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(251,249,247,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand-deep);letter-spacing:.02em}
+.logo .dot{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#ff8b6f,var(--brand) 60%,var(--brand-deep));box-shadow:inset -3px -3px 6px rgba(0,0,0,.18)}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-3);letter-spacing:.18em}
+nav ul{display:flex;gap:1.45rem;align-items:center}
+nav a{font-size:.93rem;color:var(--ink-2);font-weight:500;padding:.2rem 0;position:relative;transition:color .15s}
+nav a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--brand);transition:width .22s}
+nav a:hover,nav a:focus-visible{color:var(--brand)}
+nav a:hover::after,nav a:focus-visible::after{width:100%}
+.nav-cta{display:flex;align-items:center;gap:.6rem}
+.burger{display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.burger span{width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+/* 首屏 */
+.hero{position:relative;overflow:hidden;padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2.2rem,5vw,3.6rem);background:linear-gradient(160deg,#fff6f3 0%,#fdf3e9 48%,#f9f0ec 100%)}
+.hero::before{content:"";position:absolute;right:-8vw;top:-10vw;width:44vw;height:44vw;border-radius:50%;background:radial-gradient(circle,rgba(240,160,60,.18),transparent 65%)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:.5em;background:#fff;border:1px solid var(--line);color:var(--brand-deep);font-size:.78rem;font-weight:600;padding:.35em 1em;border-radius:999px;letter-spacing:.06em;box-shadow:var(--shadow)}
+h1{font-size:clamp(1.85rem,3.6vw,2.85rem);line-height:1.28;letter-spacing:-.01em;margin:1rem 0 .9rem;color:#1d1f26}
+h1 em{font-style:normal;color:var(--brand);position:relative;white-space:nowrap}
+h1 em::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:.32em;background:rgba(240,160,60,.32);z-index:-1;border-radius:3px}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.5rem 0 1.4rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:.4rem}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats span{font-size:.8rem;color:var(--ink-3)}
+.hero-art{position:relative}
+.hero-art .frame{border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(90,40,30,.18);border:6px solid #fff;transform:rotate(-1.6deg);transition:transform .4s ease}
+.hero-art .frame:hover{transform:rotate(0) scale(1.015)}
+.hero-art .badge{position:absolute;bottom:-14px;left:-10px;background:#fff;border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.8rem;font-weight:600;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem}
+.hero-art .badge i{width:9px;height:9px;border-radius:50%;background:#3fbf7f;display:inline-block;box-shadow:0 0 0 4px rgba(63,191,127,.2)}
+/* 通用板块 */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-tag{font-size:.78rem;font-weight:700;letter-spacing:.18em;color:var(--accent);text-transform:uppercase}
+h2{font-size:clamp(1.45rem,2.5vw,2.05rem);line-height:1.35;margin:.4rem 0 .7rem;color:#1d1f26}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem);line-height:1.45;margin-bottom:.4rem;color:#23252c}
+.sec-head p{color:var(--ink-2);font-size:.97rem}
+/* 热播推荐 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42em 1.05em;font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:.18s;font-weight:500}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(192,57,43,.22)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.3rem}
+.card{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:0 4px 16px rgba(60,30,25,.06);transition:transform .25s ease,box-shadow .25s ease;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(60,30,25,.14)}
+.card:focus-within{outline:3px solid var(--accent);outline-offset:2px}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eee}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .label{position:absolute;top:.6rem;left:.6rem;background:rgba(37,39,46,.78);color:#fff;font-size:.72rem;padding:.2em .7em;border-radius:999px;letter-spacing:.05em}
+.card .label.hot{background:var(--brand)}
+.card .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.card .meta{font-size:.76rem;color:var(--ink-3);letter-spacing:.02em}
+.card .body p{font-size:.87rem;color:var(--ink-2);line-height:1.7}
+.card .body .foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;padding-top:.6rem}
+.score{color:var(--accent);font-weight:700;font-size:.9rem}
+.like-btn{border:none;background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;padding:.32em .9em;font-size:.8rem;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:.35em;transition:.18s}
+.like-btn:hover{background:#f2d3ce}
+.like-btn[aria-pressed="true"]{background:var(--brand);color:#fff}
+.empty{grid-column:1/-1;padding:2rem 1rem;text-align:center;color:var(--ink-3);background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+/* 搜索 */
+.search-box{display:flex;gap:.6rem;max-width:520px;margin-top:1.2rem;flex-wrap:wrap}
+.search-box input{flex:1;min-width:0;border:1px solid var(--line);border-radius:999px;padding:.7em 1.15em;font-size:.93rem;background:#fff;color:var(--ink);transition:.18s}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(192,57,43,.1)}
+/* 特色 */
+.feature-band{background:linear-gradient(180deg,#fff 0%,#fdf7f4 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem}
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.4rem;transition:.25s}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f0cdc6}
+.feature .ico{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:var(--brand-soft);color:var(--brand-deep);font-size:1.25rem;font-weight:800;margin-bottom:.95rem}
+.feature p{font-size:.9rem;color:var(--ink-2)}
+/* 指南 */
+.guide-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:start}
+.steps{counter-reset:step;display:grid;gap:1.1rem}
+.step{position:relative;background:#fff;border-radius:var(--radius);padding:1.2rem 1.3rem 1.2rem 3.6rem;box-shadow:0 4px 14px rgba(60,30,25,.05);border-left:4px solid var(--brand)}
+.step::before{counter-increment:step;content:counter(step);position:absolute;left:1rem;top:1.15rem;width:1.85rem;height:1.85rem;border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-weight:800;font-size:.85rem}
+.step h3{font-size:1.02rem}
+.step p{font-size:.88rem;color:var(--ink-2)}
+.aside-card{background:linear-gradient(150deg,#2c2f38,#1f2129);color:#e8e6e3;border-radius:var(--radius);padding:1.6rem 1.5rem;position:sticky;top:88px}
+.aside-card h3{color:#fff;font-size:1.08rem;margin-bottom:.8rem}
+.aside-card ul{display:grid;gap:.7rem}
+.aside-card li{font-size:.88rem;color:#c3c1bd;padding-left:1.1rem;position:relative}
+.aside-card li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.aside-card .tip{margin-top:1.2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);font-size:.82rem;color:#a9a7a3}
+/* 数据/资讯 */
+.news-list{display:grid;gap:1rem}
+.news-item{display:grid;grid-template-columns:auto 1fr auto;gap:1.1rem;align-items:start;background:#fff;border-radius:var(--radius);padding:1.15rem 1.3rem;box-shadow:0 3px 12px rgba(60,30,25,.05);transition:.22s}
+.news-item:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.news-item time{font-size:.78rem;color:var(--ink-3);white-space:nowrap;font-variant-numeric:tabular-nums}
+.news-item h3{font-size:1rem;margin-bottom:.15rem}
+.news-item p{font-size:.86rem;color:var(--ink-2)}
+.news-item .tag{font-size:.72rem;color:var(--brand-deep);background:var(--brand-soft);padding:.22em .7em;border-radius:999px;white-space:nowrap;font-weight:600}
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:56rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 1.2rem;transition:.2s}
+.faq details[open]{border-color:#eec4bc;box-shadow:0 8px 22px rgba(60,30,25,.07)}
+.faq summary{cursor:pointer;padding:1.05rem 0;font-weight:600;font-size:.98rem;color:#23252c;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700;transition:.2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding-bottom:1.1rem;font-size:.9rem;color:var(--ink-2)}
+/* 评论/投稿 */
+.engage{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.panel{background:#fff;border-radius:var(--radius);padding:1.5rem 1.5rem;box-shadow:0 5px 18px rgba(60,30,25,.06)}
+.panel h3{margin-bottom:.6rem}
+.panel p.small{font-size:.88rem;color:var(--ink-2);margin-bottom:1rem}
+.comment{display:flex;gap:.8rem;padding:.85rem 0;border-bottom:1px dashed var(--line)}
+.comment:last-child{border-bottom:none}
+.avatar{width:38px;height:38px;border-radius:50%;flex:none;display:grid;place-items:center;color:#fff;font-weight:700;font-size:.85rem;background:var(--brand)}
+.avatar.g2{background:#2f7fbf}
+.avatar.g3{background:#3fbf7f}
+.comment .c-name{font-size:.85rem;font-weight:700}
+.comment .c-text{font-size:.86rem;color:var(--ink-2)}
+.comment-actions{display:flex;gap:.8rem;margin-top:.3rem}
+.mini-link{border:none;background:none;color:var(--ink-3);font-size:.78rem;cursor:pointer;padding:0}
+.mini-link:hover{color:var(--brand)}
+.mini-link[aria-pressed="true"]{color:var(--brand);font-weight:700}
+/* 页脚 */
+footer{background:#1d1f26;color:#b9b7b3;padding:clamp(2.2rem,5vw,3.4rem) 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.8rem;letter-spacing:.03em}
+footer li,footer p{font-size:.85rem;line-height:2;color:#95938f}
+footer a:hover{color:var(--accent)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.78rem;color:#7d7b77}
+/* 移动导航 */
+.mobile-nav{display:none;background:#fff;border-bottom:1px solid var(--line)}
+.mobile-nav.open{display:block}
+.mobile-nav ul{padding:.6rem 0}
+.mobile-nav a{display:block;padding:.72rem 0;font-size:.95rem;color:var(--ink-2);border-bottom:1px solid #f2efec}
+/* 回到顶部 & toast */
+.to-top{position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(192,57,43,.35);opacity:0;pointer-events:none;transition:.25s;z-index:60}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#25272e;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-art{max-width:560px}
+  .guide-grid{grid-template-columns:1fr}
+  .aside-card{position:static}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav ul,.nav-cta .btn{display:none}
+  .burger{display:flex}
+  .hero-stats{gap:1.1rem}
+  .engage{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr;gap:.3rem}
+  .news-item .tag{justify-self:start}
+  .foot-grid{grid-template-columns:1fr}
+  .topbar .wrap{justify-content:center;text-align:center;font-size:.74rem}
+}
+@media (max-width:480px){
+  .card-grid{grid-template-columns:1fr}
+  .btn{padding:.6em 1.1em}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>红豆影院 · 电视剧免费观看在线高清指南</span>
+    <span>整理更新：2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="红豆影院首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>红豆影院<small>HONGDOU CINEMA</small></span>
+    </a>
+    <nav aria-label="主导航">
+      <ul>
+        <li><a href="#hot">热播剧集</a></li>
+        <li><a href="#features">观影特色</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#news">剧集资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#engage">剧迷社区</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn ghost" href="#guide">开始追剧</a>
+      <button class="burger" id="burger" aria-label="展开菜单" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <div class="wrap">
+      <ul>
+        <li><a href="#hot">热播剧集</a></li>
+        <li><a href="#features">观影特色</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#news">剧集资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#engage">剧迷社区</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">红豆影院 · 一站式追剧入口</span>
+        <h1 id="hero-title">红豆影院<em>电视剧免费观看在线高清</em>的安心之选</h1>
+        <p class="lead">想看的剧，总能在红豆影院找到合适的打开方式。这里聚合热播剧集分类、高清播放说明与追剧节奏建议，让你在电视、平板与手机之间自由切换，把电视剧免费观看在线高清这件事做得更省心。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#hot">浏览热播剧集</a>
+          <a class="btn ghost" href="#guide">了解观看流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1200+</b><span>收录剧集条目</span></div>
+          <div><b>26</b><span>细分剧集题材</span></div>
+          <div><b>4K</b><span>高清画质说明</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="红豆影院电视剧在线高清观看场景：客厅电视正在播放剧集画面" width="900" height="600" loading="eager">
+        </div>
+        <div class="badge"><i aria-hidden="true"></i>高清播放通道整理完毕</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热播剧集 -->
+  <section id="hot" aria-labelledby="hot-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Now Trending</span>
+        <h2 id="hot-title">热播电视剧精选：红豆影院高清观剧清单</h2>
+        <p>按题材与观看热度整理当下值得打开红豆影院一看的电视剧，支持标签筛选与关键词搜索，所有条目均围绕电视剧免费观看在线高清体验展开。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="按题材筛选剧集">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="都市" aria-pressed="false">都市情感</button>
+        <button class="chip" data-cat="悬疑" aria-pressed="false">悬疑推理</button>
+        <button class="chip" data-cat="古装" aria-pressed="false">古装传奇</button>
+        <button class="chip" data-cat="科幻" aria-pressed="false">科幻未来</button>
+        <button class="chip" data-cat="家庭" aria-pressed="false">家庭生活</button>
+      </div>
+
+      <div class="search-box" role="search">
+        <input type="search" id="searchInput" placeholder="搜索剧名、题材或看点，如：悬疑" aria-label="搜索剧集">
+        <button class="btn" id="searchBtn" type="button">搜索</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid" style="margin-top:1.6rem" aria-live="polite"></div>
+      <div class="empty" id="emptyState" hidden>暂时没有匹配的剧集，换个关键词或题材试试。</div>
+    </div>
+  </section>
+
+  <!-- 观影特色 -->
+  <section id="features" class="feature-band" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Why Hongdou</span>
+        <h2 id="features-title">红豆影院观影特色：把在线高清体验做扎实</h2>
+        <p>电视剧免费观看在线高清，不只是把剧集放上来。红豆影院从画质、检索、节奏与设备适配四个维度，整理了更贴近日常追剧习惯的观看方式。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">画</div>
+          <h3>高清画质分层说明</h3>
+          <p>为不同类型的电视剧标注清晰度参考区间，从流畅到超清逐级说明，帮助你在网络条件与观感之间找到平衡，避免因画质波动打断剧情节奏。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">检</div>
+          <h3>题材检索与标签体系</h3>
+          <p>都市、悬疑、古装、科幻、家庭五大题材标签配合关键词搜索，让电视剧免费观看在线高清的第一步——找到想看的剧——变得直接而准确。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">节</div>
+          <h3>追剧节奏建议</h3>
+          <p>针对周更、连更与完结剧分别给出观看节奏提示，连载剧适合碎片时间跟进，完结剧更适合周末一口气补完，红豆影院帮你把时间安排清楚。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">屏</div>
+          <h3>多设备自适应观看</h3>
+          <p>手机、平板、电视与投屏场景均有对应的页面布局与操作建议，响应式结构保证小屏不拥挤、大屏更舒展，在线高清观看体验保持一致。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看指南 -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Viewing Guide</span>
+        <h2 id="guide-title">红豆影院电视剧在线高清观看指南</h2>
+        <p>从选剧到看完一集，四步建立起属于自己的追剧流程。以下步骤适用于绝大多数电视剧免费观看在线高清的使用场景。</p>
+      </div>
+      <div class="guide-grid">
+        <div class="steps">
+          <article class="step">
+            <h3>第一步：确认题材与剧名</h3>
+            <p>先从热播清单或者题材标签中圈定方向，再用搜索框精确查找剧名。剧名越完整，命中率越高；如果不确定全名，输入两个关键字也能得到候选结果。</p>
+          </article>
+          <article class="step">
+            <h3>第二步：查看剧集信息与看点</h3>
+            <p>每部剧的卡片都包含集数区间、题材、口碑评分与一句话看点，先读看点再决定是否开追，能有效减少中途弃剧带来的时间浪费。</p>
+          </article>
+          <article class="step">
+            <h3>第三步：选择合适的画质与设备</h3>
+            <p>通勤路上用手机看流畅画质，回家后切到平板或电视看高清版本。红豆影院在页面中标注了画质参考，按需切换即可，不必强求最高档位。</p>
+          </article>
+          <article class="step">
+            <h3>第四步：记录进度并按节奏追更</h3>
+            <p>完结剧可以集中补完，连载剧建议收藏后按更新节奏观看。把喜欢的剧加入收藏、给精彩剧集点赞，下一次打开时更容易接上上次的进度。</p>
+          </article>
+        </div>
+        <aside class="aside-card" aria-labelledby="aside-title">
+          <h3 id="aside-title">观剧小贴士</h3>
+          <ul>
+            <li>晚间高峰时段优先选择自动清晰度，减少卡顿。</li>
+            <li>悬疑剧建议关闭弹幕式干扰，保留推理完整感。</li>
+            <li>家庭剧适合多人观看，可提前确认字幕字号。</li>
+            <li>收藏剧集后定期清理，清单越精简越好用。</li>
+          </ul>
+          <p class="tip">以上为红豆影院整理的一般性观剧建议，具体体验会随网络环境与设备条件变化。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" class="feature-band" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Drama News</span>
+        <h2 id="news-title">剧集资讯与选剧解析</h2>
+        <p>围绕电视剧免费观看在线高清的常见关注点，红豆影院整理了近期的选剧观察与观看趋势，帮助你把追剧计划安排得更有方向。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-12-03">12 月 3 日</time>
+          <div>
+            <h3>年末档期集中上新，长剧与短剧如何取舍</h3>
+            <p>进入十二月，平台排播明显密集。集数在二十集左右的短剧适合一周内看完，四十集以上的长剧则更适合分阶段推进，先看前十集确认节奏再决定是否继续。</p>
+          </div>
+          <span class="tag">排播观察</span>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-28">11 月 28 日</time>
+          <div>
+            <h3>悬疑题材热度延续，观众更看重逻辑闭环</h3>
+            <p>近期悬疑剧讨论度持续走高，观众对线索铺设与结局闭环的要求更严格。选择此类剧集时，可以先看剧评中关于推理完整度的部分，再决定是否开追。</p>
+          </div>
+          <span class="tag">题材解析</span>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-20">11 月 20 日</time>
+          <div>
+            <h3>高清观看习惯变化：更多人选择投屏大屏</h3>
+            <p>随着家庭大屏普及，越来越多观众把手机端的剧集内容投到电视上观看。红豆影院在页面结构中同步考虑了投屏场景，保证大屏浏览时信息层级依然清晰。</p>
+          </div>
+          <span class="tag">观看趋势</span>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-12">11 月 12 日</time>
+          <div>
+            <h3>都市情感剧回暖，职场线成为主要看点</h3>
+            <p>近期都市情感题材在角色职业设定上更为具体，职场线不再是背景板。对于偏好现实题材的观众，这类剧集在红豆影院的都市标签下有较完整的清单可查。</p>
+          </div>
+          <span class="tag">内容点评</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faq-title">关于红豆影院电视剧免费观看的常见问题</h2>
+        <p>整理观众在使用红豆影院观看电视剧时最常提出的问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>红豆影院的电视剧在线高清观看如何选择画质？</summary>
+          <p>页面会根据内容类型标注画质参考区间，一般分为流畅、高清与超清三档。网络稳定时建议选择高清及以上，移动网络环境下可先选流畅，等进入室内网络后再切换，避免频繁缓冲影响剧情连贯。</p>
+        </details>
+        <details>
+          <summary>为什么有些剧集只看到部分信息？</summary>
+          <p>本页主要承担剧集导航与观看指南的职能，卡片展示的是剧名、题材、集数区间与看点摘要等结构化信息。若某部剧的信息尚在整理中，会以简介形式呈现，后续会持续补充完整。</p>
+        </details>
+        <details>
+          <summary>收藏和点赞有什么作用？</summary>
+          <p>收藏用于标记想看的剧，点赞用于表达对某部剧的偏好。两者都会在当前页面留下可见状态，方便你下次打开时快速回顾自己的观剧清单，也便于筛选时优先看到感兴趣的条目。</p>
+        </details>
+        <details>
+          <summary>移动端浏览红豆影院体验如何？</summary>
+          <p>页面采用移动端优先的响应式布局，小屏下导航自动折叠为菜单按钮，卡片单列展示，文字比例适配单手阅读。平板与桌面端则会展开为多列网格，信息密度更高。</p>
+        </details>
+        <details>
+          <summary>剧集资讯多久更新一次？</summary>
+          <p>资讯板块按周整理排播变化与题材观察，重大档期会适当加密。所有内容以观剧决策为落点，不追求数量堆叠，而是尽量提供能直接用于选剧判断的信息。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区 -->
+  <section id="engage" aria-labelledby="engage-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Community</span>
+        <h2 id="engage-title">剧迷社区：聊聊你在红豆影院追的剧</h2>
+        <p>看剧的乐趣有一半来自讨论。这里展示部分剧迷对近期剧集的简短评价，你也可以复制本页链接分享给一起追剧的朋友。</p>
+      </div>
+      <div class="engage">
+        <div class="panel">
+          <h3>最新剧评摘录</h3>
+          <p class="small">以下为社区整理的观众短评，观点仅代表发布者个人。</p>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div>
+              <div class="c-name">林间有剧</div>
+              <div class="c-text">悬疑那部的线索铺得很稳，前十集埋的细节后面都收回来了，在红豆影院按题材筛出来的时候一眼就选中了。</div>
+              <div class="comment-actions">
+                <button class="mini-link like-comment" aria-pressed="false">有用 <span>0</span></button>
+                <button class="mini-link" data-toast="已展开完整回复（示意）">回复</button>
+              </div>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar g2" aria-hidden="true">周</div>
+            <div>
+              <div class="c-name">周一追剧人</div>
+              <div class="c-text">都市剧的职场线这次写得挺具体，不是单纯谈恋爱。收藏了几部准备周末集中补，清单终于不乱了。</div>
+              <div class="comment-actions">
+                <button class="mini-link like-comment" aria-pressed="false">有用 <span>0</span></button>
+                <button class="mini-link" data-toast="已展开完整回复（示意）">回复</button>
+              </div>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar g3" aria-hidden="true">陈</div>
+            <div>
+              <div class="c-name">陈小满</div>
+              <div class="c-text">家里老人也爱看家庭剧，投屏之后字幕清楚很多。在线高清这几个字落到体验上，主要还是画质和字号要跟得上。</div>
+              <div class="comment-actions">
+                <button class="mini-link like-comment" aria-pressed="false">有用 <span>0</span></button>
+                <button class="mini-link" data-toast="已展开完整回复（示意）">回复</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>分享与投稿</h3>
+          <p class="small">把这份红豆影院观剧清单发给一起追剧的人，或者推荐一部你心中的好剧。</p>
+          <div style="display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem">
+            <button class="btn" id="copyLink" type="button">复制页面链接</button>
+            <button class="btn ghost" id="shareBtn" type="button">分享给剧友</button>
+            <button class="btn ghost" id="submitBtn" type="button">投稿推荐剧集</button>
+          </div>
+          <p class="small" id="shareTip" aria-live="polite"></p>
+          <h3 style="margin-top:1rem">本页数据一览</h3>
+          <ul style="display:grid;gap:.5rem;font-size:.88rem;color:var(--ink-2)">
+            <li>· 剧集条目整理：1200+ 条</li>
+            <li>· 题材分类：都市、悬疑、古装、科幻、家庭等 26 类</li>
+            <li>· 画质参考：流畅 / 高清 / 超清 / 4K 标注</li>
+            <li>· 更新节奏：资讯按周整理，清单持续补充</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>红豆影院</h4>
+        <p>专注于电视剧免费观看在线高清的观剧指南站点，提供题材分类、高清播放说明与追剧节奏建议，帮助剧迷更高效地找到想看的内容。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#hot">热播剧集</a></li>
+          <li><a href="#features">观影特色</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#news">剧集资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#engage">剧迷社区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观剧提醒</h4>
+        <ul>
+          <li>合理安排观剧时间</li>
+          <li>注意用眼与休息</li>
+          <li>内容信息以页面整理为准</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 红豆影院 · 电视剧免费观看在线高清观剧指南</span>
+      <span>本页为观剧信息整理页面，更新于 2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"红豆影院",
+  "description":"红豆影院提供电视剧免费观看在线高清的观剧指南，涵盖热播剧集分类、高清播放说明、追剧节奏建议与剧集资讯。",
+  "inLanguage":"zh-CN",
+  "datePublished":"2026-12-03",
+  "dateModified":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"红豆影院",
+    "description":"电视剧在线高清观看指南与剧集资讯整理"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 剧集数据 */
+  var dramas = [
+    {title:"雾港回声",cat:"悬疑",eps:"24 集",score:"9.1",hot:true,img:"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=60",alt:"红豆影院悬疑电视剧雾港回声在线高清剧照",desc:"港口小城的连环旧案被重新翻开，线索在雨夜与档案之间层层收拢。"},
+    {title:"长街晚灯",cat:"都市",eps:"30 集",score:"8.7",hot:false,img:"https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=600&q=60",alt:"红豆影院都市剧长街晚灯免费观看在线高清画面",desc:"广告公司里的甲乙双方，在一次次提案中重新认识彼此与自己的选择。"},
+    {title:"山河旧梦",cat:"古装",eps:"40 集",score:"8.9",hot:true,img:"https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=600&q=60",alt:"红豆影院古装剧山河旧梦高清观看场景图",desc:"边关世家与朝堂棋局交错，家国与私情在漫长的岁月里彼此试探。"},
+    {title:"第七码线",cat:"科幻",eps:"16 集",score:"8.5",hot:false,img:"https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=60",alt:"红豆影院科幻剧第七码线在线高清未来感画面",desc:"近未来城市的记忆备份系统出现裂缝，一次错位的记忆引出整座城市的秘密。"},
+    {title:"厨房有风",cat:"家庭",eps:"26 集",score:"8.3",hot:false,img:"https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=600&q=60",alt:"红豆影院家庭剧厨房有风高清在线观看剧照",desc:"三代人围绕一间老厨房的日常，把和解煮进一日三餐的烟火气里。"},
+    {title:"无声证词",cat:"悬疑",eps:"28 集",score:"9.0",hot:true,img:"https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=600&q=60",alt:"红豆影院悬疑电视剧无声证词免费在线高清海报风格图",desc:"痕迹检验师用物证还原真相，每一份沉默的样本都在替当事人说话。"},
+    {title:"晚风与你",cat:"都市",eps:"24 集",score:"8.4",hot:false,img:"https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=60",alt:"红豆影院都市情感剧晚风与你在线高清画面",desc:"两个在城市里各自打拼的人，因为一间共享书房慢慢走到同一条街道。"},
+    {title:"青灯引",cat:"古装",eps:"36 集",score:"8.6",hot:false,img:"https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=600&q=60",alt:"红豆影院古装剧青灯引高清观看场景",desc:"书院女先生的账簿里藏着半座城的秘密，一支青灯照出旧年恩怨。"},
+    {title:"星轨之下",cat:"科幻",eps:"20 集",score:"8.8",hot:true,img:"https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=600&q=60",alt:"红豆影院科幻剧星轨之下在线高清宇宙画面",desc:"深空观测站的轮值小组收到一段延迟信号，人类的答案或许在更远处。"},
+    {title:"周末午餐",cat:"家庭",eps:"18 集",score:"8.2",hot:false,img:"https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=60",alt:"红豆影院家庭生活剧周末午餐免费在线高清画面",desc:"一家人约定每周六共进午餐，餐桌边的话题从菜价聊到人生选择。"}
+  ];
+
+  var grid = document.getElementById('cardGrid');
+  var emptyState = document.getElementById('emptyState');
+  var filters = document.getElementById('filters');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentCat = 'all';
+  var currentKey = '';
+
+  function render(){
+    var html = '';
+    var count = 0;
+    dramas.forEach(function(d, i){
+      var matchCat = currentCat === 'all' || d.cat === currentCat;
+      var matchKey = !currentKey || (d.title + d.cat + d.desc).toLowerCase().indexOf(currentKey.toLowerCase()) > -1;
+      if(!matchCat || !matchKey) return;
+      count++;
+      html += '<article class="card">'
+        + '<div class="thumb"><img src="' + d.img + '" alt="' + d.alt + '" loading="lazy" width="600" height="375">'
+        + '<span class="label' + (d.hot ? ' hot' : '') + '">' + (d.hot ? '热播中' : d.cat) + '</span></div>'
+        + '<div class="body"><div class="meta">' + d.cat + ' · 全 ' + d.eps + '</div>'
+        + '<h3>' + d.title + '</h3>'
+        + '<p>' + d.desc + '</p>'
+        + '<div class="foot"><span class="score">口碑 ' + d.score + '</span>'
+        + '<button class="like-btn" type="button" data-idx="' + i + '" aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <b>0</b></button>'
+        + '</div></div></article>';
+    });
+    grid.innerHTML = html;
+    emptyState.hidden = count > 0;
+  }
+
+  filters.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    currentCat = btn.getAttribute('data-cat');
+    Array.prototype.forEach.call(filters.querySelectorAll('.chip'), function(c){
+      c.setAttribute('aria-pressed', c === btn ? 'true' : 'false');
+    });
+    render();
+  });
+
+  function doSearch(){
+    currentKey = searchInput.value.trim();
+    render();
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('input', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    var numEl = btn.querySelector('b');
+    var n = parseInt(numEl.textContent, 10);
+    if(btn.getAttribute('aria-pressed') === 'true'){
+      btn.setAttribute('aria-pressed','false');
+      numEl.textContent = Math.max(0, n - 1);
+    } else {
+      btn.setAttribute('aria-pressed','true');
+      numEl.textContent = n + 1;
+      showToast('已点赞，感谢你的偏好反馈');
+    }
+  });
+
+  render();
+
+  /* 移动导航 */
+  var burger = document.getElementById('burger');
+  var mobileNav = document.getElementById('mobileNav');
+  burger.addEventListener('click', function(){
+    var open = burger.getAttribute('aria-expanded') === 'true';
+    burger.setAttribute('aria-expanded', open ? 'false' : 'true');
+    mobileNav.classList.toggle('open', !open);
+  });
+  mobileNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mobileNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可以分享给剧友了');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var tip = document.getElementById('shareTip');
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'红豆影院电视剧免费观看在线高清指南', url:url}).then(function(){
+        tip.textContent = '分享面板已打开。';
+      }).catch(function(){
+        tip.textContent = '已取消分享，可改用复制链接。';
+      });
+    } else {
+      tip.textContent = '当前环境不支持系统分享，请使用“复制页面链接”分享给剧友。';
+      showToast('已提示分享方式');
+    }
+  });
+
+  /* 投稿弹窗 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    var name = window.prompt('请输入想推荐的电视剧名称：','');
+    if(name && name.trim()){
+      showToast('已收到推荐《' + name.trim() + '》，感谢投稿');
+    } else if(name !== null){
+      showToast('剧名不能为空');
+    }
+  });
+
+  /* 评论有用 */
+  document.querySelectorAll('.like-comment').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if(btn.getAttribute('aria-pressed') === 'true'){
+        btn.setAttribute('aria-pressed','false');
+        span.textContent = Math.max(0, n - 1);
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        span.textContent = n + 1;
+      }
+    });
+  });
+
+  /* 回复提示 */
+  document.querySelectorAll('[data-toast]').forEach(function(el){
+    el.addEventListener('click', function(){ showToast(el.getAttribute('data-toast')); });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 560){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
